@@ -1,124 +1,124 @@
 {
-  "asOf": "2026-11-25T09:06:44+09:00",
+  "asOf": "2026-11-26T09:06:35+09:00",
   "prices": {
     "03311187": {
       "name": "eMAXIS Slim 米国株式（S&P500）",
-      "price": 42418,
+      "price": 42313,
       "currency": "JPY",
       "source": "auto-mutual-fund",
-      "priceDate": "2026-11-24",
+      "priceDate": "2026-11-25",
       "memo": "基準価額 自動取得"
     },
     "0331418A": {
       "name": "eMAXIS Slim 全世界株式（オール・カントリー）",
-      "price": 35539,
+      "price": 35619,
       "currency": "JPY",
       "source": "auto-mutual-fund",
-      "priceDate": "2026-11-24",
+      "priceDate": "2026-11-25",
       "memo": "基準価額 自動取得"
     },
     "29313233": {
       "name": "ニッセイNASDAQ100インデックスファンド",
-      "price": 25370,
+      "price": 24926,
       "currency": "JPY",
       "source": "auto-mutual-fund",
-      "priceDate": "2026-11-24",
+      "priceDate": "2026-11-25",
       "memo": "基準価額 自動取得"
     },
     "01313098": {
       "name": "野村世界業種別投資シリーズ（世界半導体株投資）",
-      "price": 248829,
+      "price": 241379,
       "currency": "JPY",
       "source": "auto-mutual-fund",
-      "priceDate": "2026-11-24",
+      "priceDate": "2026-11-25",
       "memo": "基準価額 自動取得"
     },
     "4731299C": {
       "name": "DLIBJ公社債オープン（中期コース）",
-      "price": 8798,
+      "price": 8817,
       "currency": "JPY",
       "source": "auto-mutual-fund",
-      "priceDate": "2026-11-24",
+      "priceDate": "2026-11-25",
       "memo": "基準価額 自動取得"
     },
     "AJ312217": {
       "name": "Smart-i ゴールドファンド（為替ヘッジあり）",
-      "price": 15148,
+      "price": 14809,
       "currency": "JPY",
       "source": "auto-mutual-fund",
-      "priceDate": "2026-11-24",
+      "priceDate": "2026-11-25",
       "memo": "基準価額 自動取得"
     },
     "9432": {
       "name": "NTT",
-      "price": 168.1,
+      "price": 169.6,
       "currency": "JPY",
       "source": "auto-japan-stock",
-      "priceDate": "2026-11-25",
+      "priceDate": "2026-11-26",
       "memo": "株価 自動取得"
     },
     "8410": {
       "name": "セブン銀行",
-      "price": 345,
+      "price": 348,
       "currency": "JPY",
       "source": "auto-japan-stock",
-      "priceDate": "2026-11-25",
+      "priceDate": "2026-11-26",
       "memo": "株価 自動取得"
     },
     "6857": {
       "name": "アドバンテスト",
-      "price": 24255,
+      "price": 24650,
       "currency": "JPY",
       "source": "auto-japan-stock",
-      "priceDate": "2026-11-20",
+      "priceDate": "2026-11-26",
       "memo": "株価 自動取得"
     },
     "7741": {
       "name": "HOYA",
-      "price": 23350,
+      "price": 23880,
       "currency": "JPY",
       "source": "auto-japan-stock",
-      "priceDate": "2026-11-25",
+      "priceDate": "2026-11-26",
       "memo": "株価 自動取得"
     },
     "BTC": {
       "name": "Bitcoin",
-      "price": 9515019,
+      "price": 9603405,
       "currency": "JPY",
       "source": "auto-crypto",
-      "priceDate": "2026-11-25",
+      "priceDate": "2026-11-26",
       "memo": "JPY価格 自動取得"
     },
     "ETH": {
       "name": "Ethereum",
-      "price": 267036,
+      "price": 268951,
       "currency": "JPY",
       "source": "auto-crypto",
-      "priceDate": "2026-11-25",
+      "priceDate": "2026-11-26",
       "memo": "JPY価格 自動取得"
     },
     "XRP": {
       "name": "XRP",
-      "price": 147.18,
+      "price": 148.98,
       "currency": "JPY",
       "source": "auto-crypto",
-      "priceDate": "2026-11-25",
+      "priceDate": "2026-11-26",
       "memo": "JPY価格 自動取得"
     },
     "SOL": {
       "name": "Solana",
-      "price": 11093.88,
+      "price": 11211.43,
       "currency": "JPY",
       "source": "auto-crypto",
-      "priceDate": "2026-11-25",
+      "priceDate": "2026-11-26",
       "memo": "JPY価格 自動取得"
     },
     "DOGE": {
       "name": "Dogecoin",
-      "price": 8.8,
+      "price": 8.91,
       "currency": "JPY",
       "source": "auto-crypto",
-      "priceDate": "2026-11-25",
+      "priceDate": "2026-11-26",
       "memo": "JPY価格 自動取得"
     },
     "1605": {
@@ -523,378 +523,378 @@
     },
     "AAPL": {
       "name": "Apple",
-      "price": 354.07,
+      "price": 355.58,
       "currency": "USD",
       "source": "auto-us-stock",
-      "priceDate": "2026-11-25",
+      "priceDate": "2026-11-26",
       "memo": "株価 自動取得"
     },
     "ABBV": {
       "name": "AbbVie",
-      "price": 300.28,
+      "price": 294.48,
       "currency": "USD",
       "source": "auto-us-stock",
-      "priceDate": "2026-11-25",
+      "priceDate": "2026-11-26",
       "memo": "株価 自動取得"
     },
     "ACN": {
       "name": "Accenture",
-      "price": 232.32,
+      "price": 240.49,
       "currency": "USD",
       "source": "auto-us-stock",
-      "priceDate": "2026-11-25",
+      "priceDate": "2026-11-26",
       "memo": "株価 自動取得"
     },
     "AEHR": {
       "name": "Aehr Test Systems",
-      "price": 41.89,
+      "price": 41.44,
       "currency": "USD",
       "source": "auto-us-stock",
-      "priceDate": "2026-11-25",
+      "priceDate": "2026-11-26",
       "memo": "株価 自動取得"
     },
     "AMAT": {
       "name": "Applied Materials",
-      "price": 323.76,
+      "price": 311.18,
       "currency": "USD",
       "source": "auto-us-stock",
-      "priceDate": "2026-11-25",
+      "priceDate": "2026-11-26",
       "memo": "株価 自動取得"
     },
     "AMZN": {
       "name": "Amazon",
-      "price": 252.29,
+      "price": 244.43,
       "currency": "USD",
       "source": "auto-us-stock",
-      "priceDate": "2026-11-25",
+      "priceDate": "2026-11-26",
       "memo": "株価 自動取得"
     },
     "ASML": {
       "name": "ASML Holding",
-      "price": 1336.06,
+      "price": 1303.08,
       "currency": "USD",
       "source": "auto-us-stock",
-      "priceDate": "2026-11-25",
+      "priceDate": "2026-11-26",
       "memo": "株価 自動取得"
     },
     "AVGO": {
       "name": "Broadcom",
-      "price": 301.08,
+      "price": 300.86,
       "currency": "USD",
       "source": "auto-us-stock",
-      "priceDate": "2026-11-25",
+      "priceDate": "2026-11-26",
       "memo": "株価 自動取得"
     },
     "AWK": {
       "name": "American Water Works",
-      "price": 150.4,
+      "price": 152.84,
       "currency": "USD",
       "source": "auto-us-stock",
-      "priceDate": "2026-11-25",
+      "priceDate": "2026-11-26",
       "memo": "株価 自動取得"
     },
     "BRK.B": {
       "name": "Berkshire Hathaway",
-      "price": 577.21,
+      "price": 579.32,
       "currency": "USD",
       "source": "auto-us-stock",
-      "priceDate": "2026-11-25",
+      "priceDate": "2026-11-26",
       "memo": "株価 自動取得"
     },
     "CB": {
       "name": "Chubb",
-      "price": 375.37,
+      "price": 380.51,
       "currency": "USD",
       "source": "auto-us-stock",
-      "priceDate": "2026-11-25",
+      "priceDate": "2026-11-26",
       "memo": "株価 自動取得"
     },
     "CEG": {
       "name": "Constellation Energy",
-      "price": 244.84,
+      "price": 235.28,
       "currency": "USD",
       "source": "auto-us-stock",
-      "priceDate": "2026-11-25",
+      "priceDate": "2026-11-26",
       "memo": "株価 自動取得"
     },
     "COST": {
       "name": "Costco",
-      "price": 1091.71,
+      "price": 1086.81,
       "currency": "USD",
       "source": "auto-us-stock",
-      "priceDate": "2026-11-25",
+      "priceDate": "2026-11-26",
       "memo": "株価 自動取得"
     },
     "CSCO": {
       "name": "Cisco",
-      "price": 93.99,
+      "price": 94.2,
       "currency": "USD",
       "source": "auto-us-stock",
-      "priceDate": "2026-11-25",
+      "priceDate": "2026-11-26",
       "memo": "株価 自動取得"
     },
     "CVX": {
       "name": "Chevron",
-      "price": 208.73,
+      "price": 210.95,
       "currency": "USD",
       "source": "auto-us-stock",
-      "priceDate": "2026-11-25",
+      "priceDate": "2026-11-26",
       "memo": "株価 自動取得"
     },
     "DAL": {
       "name": "Delta Air Lines",
-      "price": 84.5,
+      "price": 82.95,
       "currency": "USD",
       "source": "auto-us-stock",
-      "priceDate": "2026-11-25",
+      "priceDate": "2026-11-26",
       "memo": "株価 自動取得"
     },
     "DUK": {
       "name": "Duke Energy",
-      "price": 130.96,
+      "price": 131.9,
       "currency": "USD",
       "source": "auto-us-stock",
-      "priceDate": "2026-11-25",
+      "priceDate": "2026-11-26",
       "memo": "株価 自動取得"
     },
     "ETN": {
       "name": "Eaton",
-      "price": 319.27,
+      "price": 317.81,
       "currency": "USD",
       "source": "auto-us-stock",
-      "priceDate": "2026-11-25",
+      "priceDate": "2026-11-26",
       "memo": "株価 自動取得"
     },
     "GOOGL": {
       "name": "Alphabet",
-      "price": 279.05,
+      "price": 273.1,
       "currency": "USD",
       "source": "auto-us-stock",
-      "priceDate": "2026-11-25",
+      "priceDate": "2026-11-26",
       "memo": "株価 自動取得"
     },
     "IONQ": {
       "name": "IonQ",
-      "price": 22.4,
+      "price": 23.54,
       "currency": "USD",
       "source": "auto-us-stock",
-      "priceDate": "2026-11-25",
+      "priceDate": "2026-11-26",
       "memo": "株価 自動取得"
     },
     "ISRG": {
       "name": "Intuitive Surgical",
-      "price": 434.46,
+      "price": 427.18,
       "currency": "USD",
       "source": "auto-us-stock",
-      "priceDate": "2026-11-25",
+      "priceDate": "2026-11-26",
       "memo": "株価 自動取得"
     },
     "JNJ": {
       "name": "Johnson & Johnson",
-      "price": 276.46,
+      "price": 273.94,
       "currency": "USD",
       "source": "auto-us-stock",
-      "priceDate": "2026-11-25",
+      "priceDate": "2026-11-26",
       "memo": "株価 自動取得"
     },
     "JPM": {
       "name": "JPMorgan Chase",
-      "price": 317.1,
+      "price": 316.74,
       "currency": "USD",
       "source": "auto-us-stock",
-      "priceDate": "2026-11-25",
+      "priceDate": "2026-11-26",
       "memo": "株価 自動取得"
     },
     "KO": {
       "name": "Coca-Cola",
-      "price": 97.62,
+      "price": 97.59,
       "currency": "USD",
       "source": "auto-us-stock",
-      "priceDate": "2026-11-25",
+      "priceDate": "2026-11-26",
       "memo": "株価 自動取得"
     },
     "LIN": {
       "name": "Linde",
-      "price": 516.83,
+      "price": 524.61,
       "currency": "USD",
       "source": "auto-us-stock",
-      "priceDate": "2026-11-25",
+      "priceDate": "2026-11-26",
       "memo": "株価 自動取得"
     },
     "LLY": {
       "name": "Eli Lilly",
-      "price": 1407.59,
+      "price": 1392.22,
       "currency": "USD",
       "source": "auto-us-stock",
-      "priceDate": "2026-11-25",
+      "priceDate": "2026-11-26",
       "memo": "株価 自動取得"
     },
     "MA": {
       "name": "Mastercard",
-      "price": 647.44,
+      "price": 659.97,
       "currency": "USD",
       "source": "auto-us-stock",
-      "priceDate": "2026-11-25",
+      "priceDate": "2026-11-26",
       "memo": "株価 自動取得"
     },
     "META": {
       "name": "Meta Platforms",
-      "price": 589.82,
+      "price": 609.89,
       "currency": "USD",
       "source": "auto-us-stock",
-      "priceDate": "2026-11-25",
+      "priceDate": "2026-11-26",
       "memo": "株価 自動取得"
     },
     "MSFT": {
       "name": "Microsoft",
-      "price": 496.13,
+      "price": 489.93,
       "currency": "USD",
       "source": "auto-us-stock",
-      "priceDate": "2026-11-25",
+      "priceDate": "2026-11-26",
       "memo": "株価 自動取得"
     },
     "NEE": {
       "name": "NextEra Energy",
-      "price": 84.58,
+      "price": 85.41,
       "currency": "USD",
       "source": "auto-us-stock",
-      "priceDate": "2026-11-25",
+      "priceDate": "2026-11-26",
       "memo": "株価 自動取得"
     },
     "NVDA": {
       "name": "NVIDIA",
-      "price": 155.38,
+      "price": 149.3,
       "currency": "USD",
       "source": "auto-us-stock",
-      "priceDate": "2026-11-25",
+      "priceDate": "2026-11-26",
       "memo": "株価 自動取得"
     },
     "O": {
       "name": "Realty Income",
-      "price": 59.55,
+      "price": 60.25,
       "currency": "USD",
       "source": "auto-us-stock",
-      "priceDate": "2026-11-25",
+      "priceDate": "2026-11-26",
       "memo": "株価 自動取得"
     },
     "ORCL": {
       "name": "Oracle",
-      "price": 109.5,
+      "price": 103.88,
       "currency": "USD",
       "source": "auto-us-stock",
-      "priceDate": "2026-11-25",
+      "priceDate": "2026-11-26",
       "memo": "株価 自動取得"
     },
     "PEP": {
       "name": "PepsiCo",
-      "price": 142.68,
+      "price": 143.93,
       "currency": "USD",
       "source": "auto-us-stock",
-      "priceDate": "2026-11-25",
+      "priceDate": "2026-11-26",
       "memo": "株価 自動取得"
     },
     "PG": {
       "name": "Procter & Gamble",
-      "price": 172.47,
+      "price": 173.23,
       "currency": "USD",
       "source": "auto-us-stock",
-      "priceDate": "2026-11-25",
+      "priceDate": "2026-11-26",
       "memo": "株価 自動取得"
     },
     "RKLB": {
       "name": "Rocket Lab",
-      "price": 45.98,
+      "price": 47.02,
       "currency": "USD",
       "source": "auto-us-stock",
-      "priceDate": "2026-11-25",
+      "priceDate": "2026-11-26",
       "memo": "株価 自動取得"
     },
     "SO": {
       "name": "Southern Company",
-      "price": 94.11,
+      "price": 95,
       "currency": "USD",
       "source": "auto-us-stock",
-      "priceDate": "2026-11-25",
+      "priceDate": "2026-11-26",
       "memo": "株価 自動取得"
     },
     "TMO": {
       "name": "Thermo Fisher",
-      "price": 695.62,
+      "price": 685.52,
       "currency": "USD",
       "source": "auto-us-stock",
-      "priceDate": "2026-11-25",
+      "priceDate": "2026-11-26",
       "memo": "株価 自動取得"
     },
     "TSM": {
       "name": "Taiwan Semiconductor",
-      "price": 349.2,
+      "price": 342.34,
       "currency": "USD",
       "source": "auto-us-stock",
-      "priceDate": "2026-11-25",
+      "priceDate": "2026-11-26",
       "memo": "株価 自動取得"
     },
     "UNH": {
       "name": "UnitedHealth",
-      "price": 341.88,
+      "price": 346.19,
       "currency": "USD",
       "source": "auto-us-stock",
-      "priceDate": "2026-11-25",
+      "priceDate": "2026-11-26",
       "memo": "株価 自動取得"
     },
     "UPS": {
       "name": "UPS",
-      "price": 110.83,
+      "price": 111.47,
       "currency": "USD",
       "source": "auto-us-stock",
-      "priceDate": "2026-11-25",
+      "priceDate": "2026-11-26",
       "memo": "株価 自動取得"
     },
     "V": {
       "name": "Visa",
-      "price": 416.78,
+      "price": 424.39,
       "currency": "USD",
       "source": "auto-us-stock",
-      "priceDate": "2026-11-25",
+      "priceDate": "2026-11-26",
       "memo": "株価 自動取得"
     },
     "VZ": {
       "name": "Verizon",
-      "price": 47.16,
+      "price": 47.28,
       "currency": "USD",
       "source": "auto-us-stock",
-      "priceDate": "2026-11-25",
+      "priceDate": "2026-11-26",
       "memo": "株価 自動取得"
     },
     "WCN": {
       "name": "Waste Connections",
-      "price": 183.89,
+      "price": 187.27,
       "currency": "USD",
       "source": "auto-us-stock",
-      "priceDate": "2026-11-25",
+      "priceDate": "2026-11-26",
       "memo": "株価 自動取得"
     },
     "WM": {
       "name": "Waste Management",
-      "price": 244.71,
+      "price": 247.29,
       "currency": "USD",
       "source": "auto-us-stock",
-      "priceDate": "2026-11-25",
+      "priceDate": "2026-11-26",
       "memo": "株価 自動取得"
     },
     "WMB": {
       "name": "Williams Companies",
-      "price": 66,
+      "price": 66.45,
       "currency": "USD",
       "source": "auto-us-stock",
-      "priceDate": "2026-11-25",
+      "priceDate": "2026-11-26",
       "memo": "株価 自動取得"
     },
     "XOM": {
       "name": "Exxon Mobil",
-      "price": 158.23,
+      "price": 158.08,
       "currency": "USD",
       "source": "auto-us-stock",
-      "priceDate": "2026-11-25",
+      "priceDate": "2026-11-26",
       "memo": "株価 自動取得"
     }
   }
