@@ -1,19 +1,19 @@
 code,name,assetType,price,currency,source,priceDate,memo
-03311187,eMAXIS Slim 米国株式（S&P500）,mutualFund,42219,JPY,auto-mutual-fund,2026-11-27,基準価額 自動取得
-0331418A,eMAXIS Slim 全世界株式（オール・カントリー）,mutualFund,35610,JPY,auto-mutual-fund,2026-11-27,基準価額 自動取得
-29313233,ニッセイNASDAQ100インデックスファンド,mutualFund,24776,JPY,auto-mutual-fund,2026-11-27,基準価額 自動取得
-01313098,野村世界業種別投資シリーズ（世界半導体株投資）,mutualFund,233830,JPY,auto-mutual-fund,2026-11-27,基準価額 自動取得
-4731299C,DLIBJ公社債オープン（中期コース）,mutualFund,8827,JPY,auto-mutual-fund,2026-11-27,基準価額 自動取得
-AJ312217,Smart-i ゴールドファンド（為替ヘッジあり）,mutualFund,14897,JPY,auto-mutual-fund,2026-11-27,基準価額 自動取得
-9432,NTT,japanStock,169.5,JPY,auto-japan-stock,2026-11-30,株価 自動取得
-8410,セブン銀行,japanStock,349.4,JPY,auto-japan-stock,2026-11-30,株価 自動取得
-6857,アドバンテスト,japanStock,26585,JPY,auto-japan-stock,2026-11-27,株価 自動取得
-7741,HOYA,japanStock,24440,JPY,auto-japan-stock,2026-11-30,株価 自動取得
-BTC,Bitcoin,crypto,9561990,JPY,auto-crypto,2026-11-30,JPY価格 自動取得
-ETH,Ethereum,crypto,263776,JPY,auto-crypto,2026-11-30,JPY価格 自動取得
-XRP,XRP,crypto,149.68,JPY,auto-crypto,2026-11-30,JPY価格 自動取得
-SOL,Solana,crypto,11378.93,JPY,auto-crypto,2026-11-30,JPY価格 自動取得
-DOGE,Dogecoin,crypto,9.17,JPY,auto-crypto,2026-11-30,JPY価格 自動取得
+03311187,eMAXIS Slim 米国株式（S&P500）,mutualFund,42928,JPY,auto-mutual-fund,2026-11-30,基準価額 自動取得
+0331418A,eMAXIS Slim 全世界株式（オール・カントリー）,mutualFund,36180,JPY,auto-mutual-fund,2026-11-30,基準価額 自動取得
+29313233,ニッセイNASDAQ100インデックスファンド,mutualFund,25442,JPY,auto-mutual-fund,2026-11-30,基準価額 自動取得
+01313098,野村世界業種別投資シリーズ（世界半導体株投資）,mutualFund,241565,JPY,auto-mutual-fund,2026-11-30,基準価額 自動取得
+4731299C,DLIBJ公社債オープン（中期コース）,mutualFund,8823,JPY,auto-mutual-fund,2026-11-30,基準価額 自動取得
+AJ312217,Smart-i ゴールドファンド（為替ヘッジあり）,mutualFund,15199,JPY,auto-mutual-fund,2026-11-30,基準価額 自動取得
+9432,NTT,japanStock,168.6,JPY,auto-japan-stock,2026-12-01,株価 自動取得
+8410,セブン銀行,japanStock,344.4,JPY,auto-japan-stock,2026-12-01,株価 自動取得
+6857,アドバンテスト,japanStock,28380,JPY,auto-japan-stock,2026-12-01,株価 自動取得
+7741,HOYA,japanStock,24645,JPY,auto-japan-stock,2026-12-01,株価 自動取得
+BTC,Bitcoin,crypto,9474376,JPY,auto-crypto,2026-12-01,JPY価格 自動取得
+ETH,Ethereum,crypto,264785,JPY,auto-crypto,2026-12-01,JPY価格 自動取得
+XRP,XRP,crypto,149.84,JPY,auto-crypto,2026-12-01,JPY価格 自動取得
+SOL,Solana,crypto,11537.51,JPY,auto-crypto,2026-12-01,JPY価格 自動取得
+DOGE,Dogecoin,crypto,9.44,JPY,auto-crypto,2026-12-01,JPY価格 自動取得
 1605,INPEX,japanStock,3278,JPY,auto-japan-stock,2026-06-29,株価 自動取得
 1662,石油資源開発,japanStock,1605,JPY,auto-japan-stock,2026-06-29,株価 自動取得
 167A,リョーサン菱洋ホールディングス,japanStock,2685,JPY,auto-japan-stock,2026-06-29,株価 自動取得
@@ -64,50 +64,50 @@ DOGE,Dogecoin,crypto,9.17,JPY,auto-crypto,2026-11-30,JPY価格 自動取得
 9735,セコム,japanStock,6451,JPY,auto-japan-stock,2026-06-29,株価 自動取得
 9759,NSD,japanStock,2485,JPY,auto-japan-stock,2026-06-29,株価 自動取得
 9843,ニトリHD,japanStock,2482.5,JPY,auto-japan-stock,2026-06-29,株価 自動取得
-AAPL,Apple,usStock,358.54,USD,auto-us-stock,2026-11-30,株価 自動取得
-ABBV,AbbVie,usStock,291.88,USD,auto-us-stock,2026-11-30,株価 自動取得
-ACN,Accenture,usStock,241.84,USD,auto-us-stock,2026-11-30,株価 自動取得
-AEHR,Aehr Test Systems,usStock,43.6,USD,auto-us-stock,2026-11-30,株価 自動取得
-AMAT,Applied Materials,usStock,322.04,USD,auto-us-stock,2026-11-30,株価 自動取得
-AMZN,Amazon,usStock,254.12,USD,auto-us-stock,2026-11-30,株価 自動取得
-ASML,ASML Holding,usStock,1325.82,USD,auto-us-stock,2026-11-30,株価 自動取得
-AVGO,Broadcom,usStock,312.34,USD,auto-us-stock,2026-11-30,株価 自動取得
-AWK,American Water Works,usStock,153.76,USD,auto-us-stock,2026-11-30,株価 自動取得
-BRK.B,Berkshire Hathaway,usStock,580.79,USD,auto-us-stock,2026-11-30,株価 自動取得
-CB,Chubb,usStock,381.02,USD,auto-us-stock,2026-11-30,株価 自動取得
-CEG,Constellation Energy,usStock,238.1,USD,auto-us-stock,2026-11-30,株価 自動取得
-COST,Costco,usStock,1097.81,USD,auto-us-stock,2026-11-30,株価 自動取得
-CSCO,Cisco,usStock,97.04,USD,auto-us-stock,2026-11-30,株価 自動取得
-CVX,Chevron,usStock,212.45,USD,auto-us-stock,2026-11-30,株価 自動取得
-DAL,Delta Air Lines,usStock,84.82,USD,auto-us-stock,2026-11-30,株価 自動取得
-DUK,Duke Energy,usStock,131.91,USD,auto-us-stock,2026-11-30,株価 自動取得
-ETN,Eaton,usStock,325.92,USD,auto-us-stock,2026-11-30,株価 自動取得
-GOOGL,Alphabet,usStock,274.96,USD,auto-us-stock,2026-11-30,株価 自動取得
-IONQ,IonQ,usStock,24.97,USD,auto-us-stock,2026-11-30,株価 自動取得
-ISRG,Intuitive Surgical,usStock,430.18,USD,auto-us-stock,2026-11-30,株価 自動取得
-JNJ,Johnson & Johnson,usStock,275.51,USD,auto-us-stock,2026-11-30,株価 自動取得
-JPM,JPMorgan Chase,usStock,322.96,USD,auto-us-stock,2026-11-30,株価 自動取得
-KO,Coca-Cola,usStock,97.4,USD,auto-us-stock,2026-11-30,株価 自動取得
-LIN,Linde,usStock,532.61,USD,auto-us-stock,2026-11-30,株価 自動取得
-LLY,Eli Lilly,usStock,1392.38,USD,auto-us-stock,2026-11-30,株価 自動取得
-MA,Mastercard,usStock,666.96,USD,auto-us-stock,2026-11-30,株価 自動取得
-META,Meta Platforms,usStock,628.96,USD,auto-us-stock,2026-11-30,株価 自動取得
-MSFT,Microsoft,usStock,492.85,USD,auto-us-stock,2026-11-30,株価 自動取得
-NEE,NextEra Energy,usStock,84.95,USD,auto-us-stock,2026-11-30,株価 自動取得
-NVDA,NVIDIA,usStock,150.49,USD,auto-us-stock,2026-11-30,株価 自動取得
-O,Realty Income,usStock,60.51,USD,auto-us-stock,2026-11-30,株価 自動取得
-ORCL,Oracle,usStock,107.13,USD,auto-us-stock,2026-11-30,株価 自動取得
-PEP,PepsiCo,usStock,144.6,USD,auto-us-stock,2026-11-30,株価 自動取得
-PG,Procter & Gamble,usStock,172.86,USD,auto-us-stock,2026-11-30,株価 自動取得
-RKLB,Rocket Lab,usStock,50.88,USD,auto-us-stock,2026-11-30,株価 自動取得
-SO,Southern Company,usStock,95.04,USD,auto-us-stock,2026-11-30,株価 自動取得
-TMO,Thermo Fisher,usStock,683.04,USD,auto-us-stock,2026-11-30,株価 自動取得
-TSM,Taiwan Semiconductor,usStock,353.34,USD,auto-us-stock,2026-11-30,株価 自動取得
-UNH,UnitedHealth,usStock,351.41,USD,auto-us-stock,2026-11-30,株価 自動取得
-UPS,UPS,usStock,112.63,USD,auto-us-stock,2026-11-30,株価 自動取得
-V,Visa,usStock,429.56,USD,auto-us-stock,2026-11-30,株価 自動取得
-VZ,Verizon,usStock,47.54,USD,auto-us-stock,2026-11-30,株価 自動取得
-WCN,Waste Connections,usStock,186.24,USD,auto-us-stock,2026-11-30,株価 自動取得
-WM,Waste Management,usStock,246.49,USD,auto-us-stock,2026-11-30,株価 自動取得
-WMB,Williams Companies,usStock,67.13,USD,auto-us-stock,2026-11-30,株価 自動取得
-XOM,Exxon Mobil,usStock,160.18,USD,auto-us-stock,2026-11-30,株価 自動取得
+AAPL,Apple,usStock,354,USD,auto-us-stock,2026-12-01,株価 自動取得
+ABBV,AbbVie,usStock,291.1,USD,auto-us-stock,2026-12-01,株価 自動取得
+ACN,Accenture,usStock,238.35,USD,auto-us-stock,2026-12-01,株価 自動取得
+AEHR,Aehr Test Systems,usStock,46.35,USD,auto-us-stock,2026-12-01,株価 自動取得
+AMAT,Applied Materials,usStock,331.63,USD,auto-us-stock,2026-12-01,株価 自動取得
+AMZN,Amazon,usStock,258.74,USD,auto-us-stock,2026-12-01,株価 自動取得
+ASML,ASML Holding,usStock,1316.13,USD,auto-us-stock,2026-12-01,株価 自動取得
+AVGO,Broadcom,usStock,324.3,USD,auto-us-stock,2026-12-01,株価 自動取得
+AWK,American Water Works,usStock,152.53,USD,auto-us-stock,2026-12-01,株価 自動取得
+BRK.B,Berkshire Hathaway,usStock,574.12,USD,auto-us-stock,2026-12-01,株価 自動取得
+CB,Chubb,usStock,377.24,USD,auto-us-stock,2026-12-01,株価 自動取得
+CEG,Constellation Energy,usStock,239.7,USD,auto-us-stock,2026-12-01,株価 自動取得
+COST,Costco,usStock,1079.73,USD,auto-us-stock,2026-12-01,株価 自動取得
+CSCO,Cisco,usStock,98.13,USD,auto-us-stock,2026-12-01,株価 自動取得
+CVX,Chevron,usStock,211.99,USD,auto-us-stock,2026-12-01,株価 自動取得
+DAL,Delta Air Lines,usStock,83.83,USD,auto-us-stock,2026-12-01,株価 自動取得
+DUK,Duke Energy,usStock,130.88,USD,auto-us-stock,2026-12-01,株価 自動取得
+ETN,Eaton,usStock,330.46,USD,auto-us-stock,2026-12-01,株価 自動取得
+GOOGL,Alphabet,usStock,295.16,USD,auto-us-stock,2026-12-01,株価 自動取得
+IONQ,IonQ,usStock,26.26,USD,auto-us-stock,2026-12-01,株価 自動取得
+ISRG,Intuitive Surgical,usStock,428.83,USD,auto-us-stock,2026-12-01,株価 自動取得
+JNJ,Johnson & Johnson,usStock,270.96,USD,auto-us-stock,2026-12-01,株価 自動取得
+JPM,JPMorgan Chase,usStock,322.31,USD,auto-us-stock,2026-12-01,株価 自動取得
+KO,Coca-Cola,usStock,95.94,USD,auto-us-stock,2026-12-01,株価 自動取得
+LIN,Linde,usStock,530.34,USD,auto-us-stock,2026-12-01,株価 自動取得
+LLY,Eli Lilly,usStock,1394.32,USD,auto-us-stock,2026-12-01,株価 自動取得
+MA,Mastercard,usStock,663.77,USD,auto-us-stock,2026-12-01,株価 自動取得
+META,Meta Platforms,usStock,633.47,USD,auto-us-stock,2026-12-01,株価 自動取得
+MSFT,Microsoft,usStock,487.2,USD,auto-us-stock,2026-12-01,株価 自動取得
+NEE,NextEra Energy,usStock,85,USD,auto-us-stock,2026-12-01,株価 自動取得
+NVDA,NVIDIA,usStock,152.55,USD,auto-us-stock,2026-12-01,株価 自動取得
+O,Realty Income,usStock,59.62,USD,auto-us-stock,2026-12-01,株価 自動取得
+ORCL,Oracle,usStock,110.44,USD,auto-us-stock,2026-12-01,株価 自動取得
+PEP,PepsiCo,usStock,142.19,USD,auto-us-stock,2026-12-01,株価 自動取得
+PG,Procter & Gamble,usStock,172.96,USD,auto-us-stock,2026-12-01,株価 自動取得
+RKLB,Rocket Lab,usStock,54.27,USD,auto-us-stock,2026-12-01,株価 自動取得
+SO,Southern Company,usStock,94.4,USD,auto-us-stock,2026-12-01,株価 自動取得
+TMO,Thermo Fisher,usStock,687.9,USD,auto-us-stock,2026-12-01,株価 自動取得
+TSM,Taiwan Semiconductor,usStock,365.37,USD,auto-us-stock,2026-12-01,株価 自動取得
+UNH,UnitedHealth,usStock,355.13,USD,auto-us-stock,2026-12-01,株価 自動取得
+UPS,UPS,usStock,113.57,USD,auto-us-stock,2026-12-01,株価 自動取得
+V,Visa,usStock,428.75,USD,auto-us-stock,2026-12-01,株価 自動取得
+VZ,Verizon,usStock,47.25,USD,auto-us-stock,2026-12-01,株価 自動取得
+WCN,Waste Connections,usStock,183.67,USD,auto-us-stock,2026-12-01,株価 自動取得
+WM,Waste Management,usStock,245.1,USD,auto-us-stock,2026-12-01,株価 自動取得
+WMB,Williams Companies,usStock,67.66,USD,auto-us-stock,2026-12-01,株価 自動取得
+XOM,Exxon Mobil,usStock,161.5,USD,auto-us-stock,2026-12-01,株価 自動取得
